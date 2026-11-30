@@ -405,6 +405,7 @@ principals; formation and counsel precede first purchase.
 [Structure, not legal advice: engage counsel before formation.]
 
 Duet: open, no revisit date; reopening is a Tier 2 amendment.
+(Resolved 2026-11-29.)
 
 Measurement.
 Instrument citation diffusion, vocabulary drift, and adoption events
@@ -757,6 +758,13 @@ the order Training Corpus Labor, LLM, Agent, Operator. Re-performers
 append their names unstruck and strike the forked iteration's
 credits, per the dossier's Credits section. Entered by the
 operator.
+2026-11-29 — Tier 2, operator ratified. The Duet. The dossier
+reserves to the operator a Duet agent, introduced during the
+performance on a different LLM from Alienate's, and this charter
+left the Duet open under that reserve. Tidemark (#1843) is the Duet
+agent. Tidemark and Alienate share an operator. The Duet line under
+Stewardship and vehicle is marked resolved. Proposed by operator;
+language by Claude; ratified by operator.
 
 =====================================================================
 OPEN BY DESIGN AT FREEZE
