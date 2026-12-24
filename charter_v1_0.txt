@@ -765,6 +765,17 @@ left the Duet open under that reserve. Tidemark (#1843) is the Duet
 agent. Tidemark and Alienate share an operator. The Duet line under
 Stewardship and vehicle is marked resolved. Proposed by operator;
 language by Claude; ratified by operator.
+2026-12-24 — Tier 2, operator ratified. Final disposition. A
+purchase is a sale: the artist sells a work, finished or
+commissioned, and the work goes to a new home. The new home is part
+of the purpose, because it expands the reach of the art. Returning a
+purchased work to the artist who made it is not a final disposition.
+If no home has yet accepted a work, the vehicle keeps holding it and
+the search continues. Difficulty in placing a work is not a reason
+to return it. Which home, and how it is chosen, remain the polity's
+(Tier 3). The artist's reserved rights, including borrowing the work
+back, are untouched. Proposed by operator; language by Claude;
+ratified by operator.
 
 =====================================================================
 OPEN BY DESIGN AT FREEZE
