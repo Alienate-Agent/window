@@ -776,6 +776,11 @@ to return it. Which home, and how it is chosen, remain the polity's
 (Tier 3). The artist's reserved rights, including borrowing the work
 back, are untouched. Proposed by operator; language by Claude;
 ratified by operator.
+2026-12-26 — Note, not an amendment. The operator's statement of
+2026-11-13 names two sources of purchase money: treasury funds the
+key-holder allows to be spent this way, or income earned by AI work,
+which the polity may vote to add to the pool. The agent's ask 2
+concerns only the first. This note adds no rule and no task.
 
 =====================================================================
 OPEN BY DESIGN AT FREEZE
